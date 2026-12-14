@@ -16,6 +16,7 @@ HALT: Programı durdurur ve işlemi bitirir.
 
 
 
+
 ALGORİTMİK MANTIK
 Kodun çalışma mantığı 4 adımdan oluşuyor:
 1. Komutları Alma: İlk olarak kullanıcıya kaç tane komut gireceği sorulur. Girilen komutlar bir `for` döngüsü ile sırayla `komutlar` listesine kaydedilir.
@@ -26,7 +27,8 @@ Kodun çalışma mantığı 4 adımdan oluşuyor:
 
 
 
+
 NASIL ÇALIŞTIRILIR ?
- Gereksinimler
- Bilgisayarınızda "Python 3.x" sürümünün yüklü olması yeterlidir (harici bir kütüphane gerektirmez).
+Gereksinimler
+Bilgisayarınızda "Python 3.x" sürümünün yüklü olması yeterlidir (harici bir kütüphane gerektirmez).
 
