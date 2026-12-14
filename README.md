@@ -1,4 +1,4 @@
- BLM101 - Basit CPU ve Komut Yorumlayıcı Simülatörü
+ BLM101 - BASİT CPU VE KOMUT YORUMLAYICI SİMÜLATÖRÜ
 
 Öğrenci Adı Soyadı: İlayda Tekerlek  
 Öğrenci Numarası: 25360859068  
